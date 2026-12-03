@@ -113,20 +113,23 @@ insert into storage.buckets (id, name, public, file_size_limit)
 values ('media', 'media', true, 52428800)
 on conflict (id) do nothing;
 
--- Starting content from the designs
-insert into public.profile (id, intro, contact_text, instagram_url, tiktok_url)
+-- Mock starting content (placeholders: change everything in the admin)
+insert into public.profile (id, intro, contact_text, contact_email, instagram_url, tiktok_url)
 values (
   1,
-  'Short intro about experience and how long I have been modeling.',
-  'Available for bookings, collaborations and creative projects from intimate independent productions to larger scale campaigns. For all bookings and professional enquiries, please contact my mother agency.',
+  'Hi, I''m Ymani. This is placeholder text: write a short intro about your experience and how long you have been modeling.
+
+A second paragraph can go here.',
+  'Available for bookings, collaborations and creative projects. For all bookings and professional enquiries, please contact my mother agency.',
+  'hello@example.com',
   'https://instagram.com/',
   'https://tiktok.com/'
 );
 
 insert into public.measurements (label, value, sort_order) values
-  ('Height', '174 cm', 1), ('Bust', '79 cm', 2), ('Waist', '68,5 cm', 3), ('Hips', '95 cm', 4),
-  ('Bra', '75 A', 5), ('Top', 'S / 36', 6), ('Bottom', 'S / 36', 7), ('Shoes', '40 EUR', 8),
-  ('Hair', 'Brown', 9), ('Eyes', 'Brown', 10);
+  ('Height', '175 cm', 1), ('Bust', '80 cm', 2), ('Waist', '62 cm', 3), ('Hips', '90 cm', 4),
+  ('Bra', '75 B', 5), ('Top', 'S / 36', 6), ('Bottom', 'S / 36', 7), ('Shoes', '39 EUR', 8),
+  ('Hair', 'Black', 9), ('Eyes', 'Brown', 10);
 
 insert into public.categories (slug, name, section, sort_order) values
   ('editorial', 'Editorial', 'portfolio', 1),
@@ -141,14 +144,22 @@ insert into public.categories (slug, name, section, sort_order) values
   ('work-editorial', 'Editorial', 'work', 4);
 
 insert into public.agencies (kind, country, name, email, sort_order) values
-  ('mother', null, '2R Modelmanagement', 'info@2rmodels.com', 1),
-  ('international', 'Germany', 'East West Models', 'booking@eastwestmodels.de', 2);
+  ('mother', null, 'Example Model Management', 'bookings@example.com', 1),
+  ('international', 'France', 'Sample Models Paris', 'paris@example.com', 2),
+  ('international', 'United Kingdom', 'Sample Models London', 'london@example.com', 3);
 
 insert into public.projects (section, slug, category, title, subtitle, credits, sort_order) values
-  ('portfolio', 'jill-slagter-undercover', 'editorial', 'Jill Slagter', 'Collection',
-   '[{"role":"Designer","name":"Jill Slagter"},{"role":"Photographer","name":"Olivia Grace"},{"role":"MUAH","name":"Chez"}]', 1);
+  ('portfolio', 'test-editorial-shoot', 'editorial', 'Test Editorial', 'Magazine story',
+   '[{"role":"Photographer","name":"Photographer name"},{"role":"Stylist","name":"Stylist name"},{"role":"MUAH","name":"MUAH name"}]', 1),
+  ('portfolio', 'test-beauty-shoot', 'beauty', 'Test Beauty', 'Skincare campaign',
+   '[{"role":"Photographer","name":"Photographer name"},{"role":"MUAH","name":"MUAH name"}]', 2),
+  ('portfolio', 'test-lifestyle-shoot', 'lifestyle', 'Test Lifestyle', 'Summer lookbook',
+   '[{"role":"Photographer","name":"Photographer name"}]', 3);
 
 insert into public.projects (section, slug, category, title, subtitle, designers, description, hero_label, hero_note, sort_order) values
-  ('work', 'past-present-future-show', 'shows', 'Past Present Future Show', 'Amsterdam Fashion Week',
-   'Jannah Edracht x Guillaume Philibert', 'Fashion turns onto a runway to celebrate 750 years of Amsterdam',
-   'Show report', 'Celebrating 750 years Amsterdam', 1);
+  ('work', 'test-fashion-show', 'shows', 'Test Fashion Show', 'Fashion Week',
+   'Designer name', 'Placeholder description of the show. Replace this in the admin.',
+   'Show report', 'Short note about the show', 1),
+  ('work', 'test-brand-campaign', 'brands', 'Test Brand Campaign', 'Spring campaign',
+   'Brand name', 'Placeholder description of the campaign. Replace this in the admin.',
+   'Campaign', 'Short note about the campaign', 2);
