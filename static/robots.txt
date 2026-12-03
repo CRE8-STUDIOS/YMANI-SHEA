@@ -1,0 +1,3 @@
+# allow crawling everything except the admin portal
+User-agent: *
+Disallow: /admin

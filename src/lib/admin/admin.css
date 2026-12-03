@@ -1,0 +1,78 @@
+/* Admin portal only: imported by src/routes/admin/+layout.svelte */
+
+.admin main {
+	max-width: calc(900px + 2 * var(--gutter));
+	margin-inline: auto;
+	padding: var(--gap-large) var(--gutter) var(--section);
+}
+
+.admin h2 {
+	margin-bottom: var(--gap-large);
+}
+
+.admin section + section {
+	margin-top: var(--section);
+}
+
+.admin form {
+	display: grid;
+	gap: var(--gap-large);
+}
+
+.admin .field {
+	display: grid;
+	gap: 0.25rem;
+}
+
+.admin input,
+.admin textarea,
+.admin select {
+	width: 100%;
+	padding: 0.5rem 0;
+	font: inherit;
+	font-size: var(--text-body);
+	color: inherit;
+	background: transparent;
+	border: 0;
+	border-bottom: 1px solid var(--color-text);
+	border-radius: 0;
+	outline: none;
+}
+
+.admin input:focus,
+.admin textarea:focus,
+.admin select:focus {
+	border-bottom-width: 2px;
+	padding-bottom: calc(0.5rem - 1px);
+}
+
+.admin textarea {
+	resize: vertical;
+	line-height: 1.5;
+}
+
+.admin .actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--gap-large);
+}
+
+.admin .button {
+	padding: 0.9rem 1.6rem;
+	color: var(--color-background);
+	background: var(--color-text);
+}
+
+.admin .button:disabled {
+	opacity: 0.5;
+}
+
+.admin .link {
+	text-decoration: underline;
+	text-underline-offset: 0.3em;
+}
+
+.admin .danger {
+	color: var(--color-accent);
+}
