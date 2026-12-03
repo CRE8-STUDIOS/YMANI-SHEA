@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | PORTFOLIO</title>
+	<title>YMANI SHEA | PORTFOLIO</title>
 </svelte:head>
 
 <PageTop {categories} {active} extra={twin} title={'Port\nfolio'} {note} />

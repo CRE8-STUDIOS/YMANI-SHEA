@@ -16,12 +16,12 @@
 <section class="split">
 	<div class="portrait" use:reveal>
 		{#if portrait}
-			<img src={portrait} alt="Nayome Kaia" loading="eager" fetchpriority="high" />
+			<img src={portrait} alt="Ymani Shea" loading="eager" fetchpriority="high" />
 		{/if}
 	</div>
 
 	<div class="info">
-		<h1>Nayome <br />Kaia</h1>
+		<h1>Ymani <br />Shea</h1>
 
 		<div class="copy">
 			<dl class="measurements">

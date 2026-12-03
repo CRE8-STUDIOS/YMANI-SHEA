@@ -6,9 +6,9 @@
 </script>
 
 <section>
-	<h1 class="sr-only">Nayome Kaia</h1>
+	<h1 class="sr-only">Ymani Shea</h1>
 	{#if video}
-		<AutoVideo src={video} title="Nayome Kaia" overlay autoUnmute />
+		<AutoVideo src={video} title="Ymani Shea" overlay autoUnmute />
 	{/if}
 </section>
 

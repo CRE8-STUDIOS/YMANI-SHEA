@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN | CONTACT</title>
+	<title>YMANI SHEA | ADMIN | CONTACT</title>
 </svelte:head>
 
 <ContactEditor {contactText} {contactEmail} {agencies} />

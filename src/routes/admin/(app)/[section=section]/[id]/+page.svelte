@@ -6,7 +6,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN | {data.project.title.toUpperCase()}</title>
+	<title>YMANI SHEA | ADMIN | {data.project.title.toUpperCase()}</title>
 </svelte:head>
 
 <!-- Fresh form state per project (uploads and credits keep local state) -->

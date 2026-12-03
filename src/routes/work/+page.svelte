@@ -9,7 +9,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | WORK</title>
+	<title>YMANI SHEA | WORK</title>
 </svelte:head>
 
 <PageTop {categories} {active} {title} />

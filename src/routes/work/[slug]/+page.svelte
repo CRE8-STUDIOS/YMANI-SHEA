@@ -11,7 +11,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | {title.toUpperCase()}</title>
+	<title>YMANI SHEA | {title.toUpperCase()}</title>
 </svelte:head>
 
 {#if data.background}<PageBackground {...data.background} />{/if}

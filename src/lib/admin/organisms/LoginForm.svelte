@@ -12,7 +12,7 @@
 </script>
 
 <main class="login">
-	<p class="logo">Nayome Kaia <span class="label">Admin</span></p>
+	<p class="logo">Ymani Shea <span class="label">Admin</span></p>
 
 	{#if form?.error}
 		<p class="label danger" role="alert">{form.error}</p>

@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN LOGIN</title>
+	<title>YMANI SHEA | ADMIN LOGIN</title>
 </svelte:head>
 
 <LoginForm {denied} {form} />

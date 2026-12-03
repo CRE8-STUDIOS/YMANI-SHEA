@@ -1,4 +1,4 @@
--- NAYOME KAIA — database schema
+-- YMANI SHEA — database schema
 -- Run once in Supabase → SQL Editor.
 -- Images/videos live in the public storage bucket "media"; columns ending in
 -- _path hold the file path inside that bucket (e.g. 'work/past-present-future/1.jpg').

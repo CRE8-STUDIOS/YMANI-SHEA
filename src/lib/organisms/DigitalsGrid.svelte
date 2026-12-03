@@ -9,7 +9,7 @@
 	{#each photos as { src, alt }, index}
 		<div class="photo" use:reveal={(index % 2) * 120}>
 			{#if src}
-				<img {src} alt={alt || 'Nayome Kaia digital'} loading="lazy" />
+				<img {src} alt={alt || 'Ymani Shea digital'} loading="lazy" />
 			{/if}
 		</div>
 	{/each}

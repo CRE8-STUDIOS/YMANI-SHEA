@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN | {section.toUpperCase()}</title>
+	<title>YMANI SHEA | ADMIN | {section.toUpperCase()}</title>
 </svelte:head>
 
 <ProjectList {section} {active} {total} {projects} {categories} />

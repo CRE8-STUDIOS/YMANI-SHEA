@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA</title>
+	<title>YMANI SHEA</title>
 </svelte:head>
 
 <HomeVideo {video} />

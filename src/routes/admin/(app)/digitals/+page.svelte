@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN | DIGITALS</title>
+	<title>YMANI SHEA | ADMIN | DIGITALS</title>
 </svelte:head>
 
 <DigitalsEditor {profile} {measurements} {max} {digitals} />

@@ -10,7 +10,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | DIGITALS</title>
+	<title>YMANI SHEA | DIGITALS</title>
 </svelte:head>
 
 <DigitalsIntro {portrait} {measurements} {intro} {links} />

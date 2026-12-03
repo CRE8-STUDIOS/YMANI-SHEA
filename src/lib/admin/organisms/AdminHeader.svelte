@@ -12,7 +12,7 @@
 </script>
 
 <header>
-	<a class="logo" href="/admin">Nayome Kaia <span class="label">Admin</span></a>
+	<a class="logo" href="/admin">Ymani Shea <span class="label">Admin</span></a>
 
 	<nav aria-label="Admin">
 		{#each links as { href, label }}

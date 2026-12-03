@@ -1,4 +1,4 @@
--- NAYOME KAIA — admin access
+-- YMANI SHEA — admin access
 -- Only emails listed in public.admins (and signed in via Supabase Auth) can change content.
 -- The public website keeps read-only access (see schema.sql).
 

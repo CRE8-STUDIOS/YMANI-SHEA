@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN | HOME</title>
+	<title>YMANI SHEA | ADMIN | HOME</title>
 </svelte:head>
 
 <HomeEditor {video} {url} />

@@ -8,7 +8,7 @@
 </script>
 
 <svelte:head>
-	<title>NAYOME KAIA | ADMIN</title>
+	<title>YMANI SHEA | ADMIN</title>
 </svelte:head>
 
 <AdminOverview {sections} />

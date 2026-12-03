@@ -15,7 +15,7 @@
 </script>
 
 <header class:overlay>
-	<a class="logo" href="/">Nayome Kaia</a>
+	<a class="logo" href="/">Ymani Shea</a>
 
 	<nav aria-label="Main">
 		<ul>
